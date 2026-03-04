@@ -1,0 +1,5 @@
+{
+  "name": "SmartDrain AI – Real-Time Urban Flood Prevention System",
+  "description": "An advanced IoT-based dashboard for monitoring urban drainage systems, detecting blockages, and predicting flood risks using real-time sensor simulation and AI logic.",
+  "requestFramePermissions": []
+}
